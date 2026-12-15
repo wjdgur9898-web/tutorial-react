@@ -1,0 +1,36 @@
+# 설치된 패키지 (npm install로 다시 설치)
+node_modules/
+
+# 빌드 결과와 캐시 (npm run build로 다시 생성)
+dist/
+dist-ssr/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# 환경 변수: API 키 등 비밀 값이 들어가므로 올리지 않음
+# (형식만 적은 .env.example은 공유)
+.env
+.env.*
+!.env.example
+*.local
+
+# 로그
+logs/
+*.log
+
+# 에디터 개인 설정 (추천 확장 목록은 공유)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Claude Code 개인 설정
+.claude/settings.local.json
+
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office 임시 파일
+~$*
